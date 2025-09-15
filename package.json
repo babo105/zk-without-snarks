@@ -1,0 +1,79 @@
+{
+  "name": "zk-without-snarks",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "ZK without SNARKs: Practical ZK-like proofs using BLS primitives, accumulators, and KZG commitments",
+  "license": "MIT",
+  "keywords": [
+    "zero-knowledge",
+    "cryptography",
+    "bls-signatures",
+    "typescript",
+    "kzg-commitments",
+    "bilinear-pairings",
+    "educational",
+    "blockchain",
+    "pairing-cryptography",
+    "accumulator",
+    "polynomial-commitments",
+    "bls12-381",
+    "wasm",
+    "watcher",
+    "naysayer",
+    "dispute-resolution",
+    "proof-of-knowledge",
+    "signature-aggregation",
+    "elliptic-curves",
+    "cryptographic-proofs",
+    "zk-proofs",
+    "lightweight-zk",
+    "bilinear-accumulator",
+    "schnorr-proofs",
+    "mathematical-cryptography",
+    "privacy-preserving",
+    "consensus-protocols",
+    "ethereum",
+    "demo",
+    "tutorial"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "prepare": "husky install",
+    "format": "prettier --write .",
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "demo:a": "tsx src/demos/demo-a.ts",
+    "demo:b": "tsx src/demos/demo-b.ts",
+    "demo:c": "tsx src/demos/demo-c.ts",
+    "demo:d": "tsx src/demos/demo-d.ts"
+  },
+  "lint-staged": {
+    "*.{ts,tsx,js,json,md}": [
+      "prettier --write"
+    ],
+    "*.{ts,tsx}": [
+      "eslint --fix"
+    ]
+  },
+  "dependencies": {
+    "@noble/hashes": "^1.5.0",
+    "bls-eth-wasm": "^1.4.0",
+    "bls-wasm": "^1.2.0",
+    "tslib": "^2.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.18.3",
+    "@typescript-eslint/eslint-plugin": "8.43.0",
+    "@typescript-eslint/parser": "8.43.0",
+    "eslint": "9.35.0",
+    "eslint-config-prettier": "9.1.2",
+    "husky": "9.1.7",
+    "lint-staged": "15.5.2",
+    "prettier": "3.6.2",
+    "tsx": "4.20.5",
+    "typescript": "5.9.2"
+  }
+}
